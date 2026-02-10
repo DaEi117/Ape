@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" id="card">
+    <h1>Would you like to be my valentine?</h1>
+
+    <div class="buttons" id="buttons">
+      <button id="yesBtn" class="btn btn-yes" type="button">Yes</button>
+      <button id="noBtn" class="btn btn-no" type="button" aria-label="No">No</button>
+    </div>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <h2>Ich liebe dich Ape 💙</h2>
+
+      <div class="slideshow">
+        <img
+          id="slideImg"
+          src=""
+          alt="Party Bild"
+          loading="lazy"
+        />
+        <div class="slide-dots" id="dots"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
